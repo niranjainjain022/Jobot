@@ -1,0 +1,13 @@
+{
+  "keyword": "data engineer",
+  "location_name": "Washington, DC",
+  "radius": 25,
+  "organization": "",
+  "job_category_code": "",
+  "remote_only": false,
+  "min_pay": 0,
+  "who_may_apply": "public",
+  "results_per_page": 250,
+  "max_results": 1000,
+  "output_dir": "output"
+}

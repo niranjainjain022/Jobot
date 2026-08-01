@@ -1,0 +1,9 @@
+{
+  "country": "us",
+  "keywords": "data engineer",
+  "min_salary": null,
+  "contract_type": null,
+  "max_days_old": null,
+  "max_results": 50,
+  "output_dir": "output"
+}
